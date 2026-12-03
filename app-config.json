@@ -1,0 +1,57 @@
+{
+  "logLevel": "Info",
+  "bypassLan": false,
+  "proxies": [
+    {
+      "appNames": [
+        "Antigravity IDE.exe",
+        "Antigravity.exe",
+        "language_server_windows_x64.exe",
+        "language_server.exe",
+        "agy.exe",
+        "node.exe",
+        "git.exe",
+        "ssh.exe",
+        "git-remote-https.exe",
+        "git-remote-http.exe"
+      ],
+      "socks5ProxyEndpoint": "127.0.0.1:10808",
+      "username": "",
+      "password": "",
+      "socks5Transport": "TCP",
+      "tlsAllowInvalidCertificate": false,
+      "supportedProtocols": [
+        "TCP",
+        "UDP"
+      ],
+      "supportedAddressFamilies": [
+        "IPv4",
+        "IPv6"
+      ]
+    },
+    {
+      "appNames": [
+        "Figma.exe",
+        "figma_agent.exe"
+      ],
+      "socks5ProxyEndpoint": "127.0.0.1:8089",
+      "username": "",
+      "password": "",
+      "socks5Transport": "TCP",
+      "tlsAllowInvalidCertificate": false,
+      "supportedProtocols": [
+        "TCP"
+      ],
+      "supportedAddressFamilies": [
+        "IPv4",
+        "IPv6"
+      ]
+    }
+  ],
+  "excludes": [],
+  "dns": {
+    "mode": "Direct",
+    "proxyId": "primary",
+    "serverOverride": null
+  }
+}
